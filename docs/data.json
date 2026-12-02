@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02 12:42:38 JST",
+  "updatedAt": "2026-12-02 13:12:29 JST",
   "facilityName": "秋ヶ瀬公園",
   "purposes": [
     "軟式野球",
@@ -92,9 +92,9 @@
       "date": "2026-12-02",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "2",
-      "statusText": "電話受付",
-      "symbol": "☎",
+      "status": "3",
+      "statusText": "期間外",
+      "symbol": "-",
       "available": false,
       "lotteryAppNum": 0
     },
@@ -122,9 +122,9 @@
       "date": "2026-12-02",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "2",
-      "statusText": "電話受付",
-      "symbol": "☎",
+      "status": "3",
+      "statusText": "期間外",
+      "symbol": "-",
       "available": false,
       "lotteryAppNum": 0
     },
@@ -152,9 +152,9 @@
       "date": "2026-12-02",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "2",
-      "statusText": "電話受付",
-      "symbol": "☎",
+      "status": "3",
+      "statusText": "期間外",
+      "symbol": "-",
       "available": false,
       "lotteryAppNum": 0
     },
@@ -182,9 +182,9 @@
       "date": "2026-12-02",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "2",
-      "statusText": "電話受付",
-      "symbol": "☎",
+      "status": "3",
+      "statusText": "期間外",
+      "symbol": "-",
       "available": false,
       "lotteryAppNum": 0
     },
@@ -212,9 +212,9 @@
       "date": "2026-12-02",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "2",
-      "statusText": "電話受付",
-      "symbol": "☎",
+      "status": "3",
+      "statusText": "期間外",
+      "symbol": "-",
       "available": false,
       "lotteryAppNum": 0
     },
@@ -272,9 +272,9 @@
       "date": "2026-12-02",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "8",
-      "statusText": "予約済",
-      "symbol": "×",
+      "status": "3",
+      "statusText": "期間外",
+      "symbol": "-",
       "available": false,
       "lotteryAppNum": 0
     },
@@ -302,9 +302,9 @@
       "date": "2026-12-02",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "8",
-      "statusText": "予約済",
-      "symbol": "×",
+      "status": "3",
+      "statusText": "期間外",
+      "symbol": "-",
       "available": false,
       "lotteryAppNum": 0
     },
@@ -16671,7 +16671,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 6
+      "lotteryAppNum": 7
     },
     {
       "subFacilityId": 630,
@@ -16701,7 +16701,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 7
+      "lotteryAppNum": 8
     },
     {
       "subFacilityId": 631,
@@ -16731,7 +16731,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 7
+      "lotteryAppNum": 8
     },
     {
       "subFacilityId": 632,
@@ -16761,7 +16761,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 5
+      "lotteryAppNum": 6
     },
     {
       "subFacilityId": 633,
