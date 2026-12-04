@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04 19:12:21 JST",
+  "updatedAt": "2026-12-04 19:42:33 JST",
   "facilityName": "秋ヶ瀬公園",
   "purposes": [
     "軟式野球",
@@ -16116,7 +16116,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 3
+      "lotteryAppNum": 2
     },
     {
       "subFacilityId": 270,
@@ -16146,7 +16146,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 3
+      "lotteryAppNum": 2
     },
     {
       "subFacilityId": 273,
@@ -16176,7 +16176,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 3
+      "lotteryAppNum": 2
     },
     {
       "subFacilityId": 274,
@@ -16206,7 +16206,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 42
+      "lotteryAppNum": 41
     },
     {
       "subFacilityId": 303,
