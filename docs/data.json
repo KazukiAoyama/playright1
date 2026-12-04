@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04 11:13:25 JST",
+  "updatedAt": "2026-12-04 11:42:46 JST",
   "facilityName": "秋ヶ瀬公園",
   "purposes": [
     "軟式野球",
@@ -13416,7 +13416,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 20
+      "lotteryAppNum": 25
     },
     {
       "subFacilityId": 630,
@@ -13446,7 +13446,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 20
+      "lotteryAppNum": 25
     },
     {
       "subFacilityId": 631,
@@ -13536,7 +13536,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 6
+      "lotteryAppNum": 11
     },
     {
       "subFacilityId": 268,
@@ -13596,7 +13596,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 9
+      "lotteryAppNum": 14
     },
     {
       "subFacilityId": 270,
@@ -16011,7 +16011,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 9
+      "lotteryAppNum": 10
     },
     {
       "subFacilityId": 632,
@@ -16056,7 +16056,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 0
+      "lotteryAppNum": 1
     },
     {
       "subFacilityId": 268,
@@ -18546,7 +18546,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 1
+      "lotteryAppNum": 0
     },
     {
       "subFacilityId": 633,
@@ -18576,7 +18576,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 1
+      "lotteryAppNum": 0
     },
     {
       "subFacilityId": 268,

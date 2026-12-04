@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04 11:13:22 JST",
+  "updatedAt": "2026-12-04 11:42:43 JST",
   "facilityCategory": "さいたま市公共施設予約システム（少年野球場・ソフトボール場）",
   "targetUrl": "https://saitama.rsv.ws-scs.jp/web/rsvWTransInstSrchBuildAction.do",
   "targetGrounds": [
@@ -57,9 +57,9 @@
     }
   ],
   "totalSlots": 3472,
-  "availableSlotsCount": 1054,
+  "availableSlotsCount": 1050,
   "weekendHolidaySlots": 1008,
-  "weekendHolidayAvailable": 15,
+  "weekendHolidayAvailable": 14,
   "data": [
     {
       "groundName": "さくら草公園",
@@ -7064,10 +7064,10 @@
       "holidayName": "",
       "startTime": "09:00:00",
       "endTime": "12:00:00",
-      "status": "available",
-      "statusText": "空き",
-      "symbol": "○",
-      "available": true
+      "status": "full",
+      "statusText": "予約あり",
+      "symbol": "×",
+      "available": false
     },
     {
       "groundName": "西堀高沼公園",
@@ -13336,10 +13336,10 @@
       "holidayName": "",
       "startTime": "09:00:00",
       "endTime": "12:00:00",
-      "status": "available",
-      "statusText": "空き",
-      "symbol": "○",
-      "available": true
+      "status": "full",
+      "statusText": "予約あり",
+      "symbol": "×",
+      "available": false
     },
     {
       "groundName": "西堀高沼公園",
@@ -19608,10 +19608,10 @@
       "holidayName": "",
       "startTime": "09:00:00",
       "endTime": "12:00:00",
-      "status": "available",
-      "statusText": "空き",
-      "symbol": "○",
-      "available": true
+      "status": "full",
+      "statusText": "予約あり",
+      "symbol": "×",
+      "available": false
     },
     {
       "groundName": "西堀高沼公園",
@@ -23720,10 +23720,10 @@
       "holidayName": "",
       "startTime": "09:00:00",
       "endTime": "13:00:00",
-      "status": "available",
-      "statusText": "空き",
-      "symbol": "○",
-      "available": true
+      "status": "full",
+      "statusText": "予約あり",
+      "symbol": "×",
+      "available": false
     },
     {
       "groundName": "荒川総合運動公園",
@@ -23816,10 +23816,10 @@
       "holidayName": "",
       "startTime": "09:00:00",
       "endTime": "13:00:00",
-      "status": "available",
-      "statusText": "空き",
-      "symbol": "○",
-      "available": true
+      "status": "full",
+      "statusText": "予約あり",
+      "symbol": "×",
+      "available": false
     },
     {
       "groundName": "荒川総合運動公園",
@@ -23896,10 +23896,10 @@
       "holidayName": "",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "full",
-      "statusText": "予約あり",
-      "symbol": "×",
-      "available": false
+      "status": "available",
+      "statusText": "空き",
+      "symbol": "○",
+      "available": true
     },
     {
       "groundName": "荒川総合運動公園",
