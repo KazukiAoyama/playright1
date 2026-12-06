@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06 08:42:38 JST",
+  "updatedAt": "2026-12-06 09:12:44 JST",
   "facilityCategory": "さいたま市公共施設予約システム（少年野球場・ソフトボール場）",
   "targetUrl": "https://saitama.rsv.ws-scs.jp/web/rsvWTransInstSrchBuildAction.do",
   "targetGrounds": [
@@ -57,7 +57,7 @@
     }
   ],
   "totalSlots": 3472,
-  "availableSlotsCount": 1011,
+  "availableSlotsCount": 1009,
   "weekendHolidaySlots": 1008,
   "weekendHolidayAvailable": 22,
   "data": [
@@ -8088,10 +8088,10 @@
       "holidayName": "",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "available",
-      "statusText": "空き",
-      "symbol": "○",
-      "available": true
+      "status": "full",
+      "statusText": "予約あり",
+      "symbol": "×",
+      "available": false
     },
     {
       "groundName": "見沼臨時グラウンド",
@@ -9880,10 +9880,10 @@
       "holidayName": "",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "available",
-      "statusText": "空き",
-      "symbol": "○",
-      "available": true
+      "status": "full",
+      "statusText": "予約あり",
+      "symbol": "×",
+      "available": false
     },
     {
       "groundName": "見沼臨時グラウンド",
