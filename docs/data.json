@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-09 22:42:02 JST",
+  "updatedAt": "2026-12-10 06:13:48 JST",
   "facilityName": "秋ヶ瀬公園",
   "purposes": [
     "軟式野球",
     "ソフトボール"
   ],
   "totalSlots": 1440,
-  "availableSlotsCount": 582,
+  "availableSlotsCount": 570,
   "data": [
     {
       "subFacilityId": 303,
@@ -14,366 +14,6 @@
       "courtName": "ソフトボール場第５グラウンド",
       "rawSubFacilityName": "ソフトボール場第５グラウンド",
       "timeSlotType": "午前",
-      "date": "2026-12-09",
-      "startTime": "08:30:00",
-      "endTime": "12:30:00",
-      "status": "6",
-      "statusText": "点検・不可",
-      "symbol": "×",
-      "available": false,
-      "lotteryAppNum": 0
-    },
-    {
-      "subFacilityId": 303,
-      "subFacilityName": "ソフトボール場第５グラウンド",
-      "courtName": "ソフトボール場第５グラウンド",
-      "rawSubFacilityName": "ソフトボール場第５グラウンド",
-      "timeSlotType": "午後",
-      "date": "2026-12-09",
-      "startTime": "13:00:00",
-      "endTime": "17:00:00",
-      "status": "6",
-      "statusText": "点検・不可",
-      "symbol": "×",
-      "available": false,
-      "lotteryAppNum": 0
-    },
-    {
-      "subFacilityId": 304,
-      "subFacilityName": "ソフトボール場第６グラウンド",
-      "courtName": "ソフトボール場第６グラウンド",
-      "rawSubFacilityName": "ソフトボール場第６グラウンド",
-      "timeSlotType": "午前",
-      "date": "2026-12-09",
-      "startTime": "08:30:00",
-      "endTime": "12:30:00",
-      "status": "6",
-      "statusText": "点検・不可",
-      "symbol": "×",
-      "available": false,
-      "lotteryAppNum": 0
-    },
-    {
-      "subFacilityId": 304,
-      "subFacilityName": "ソフトボール場第６グラウンド",
-      "courtName": "ソフトボール場第６グラウンド",
-      "rawSubFacilityName": "ソフトボール場第６グラウンド",
-      "timeSlotType": "午後",
-      "date": "2026-12-09",
-      "startTime": "13:00:00",
-      "endTime": "17:00:00",
-      "status": "6",
-      "statusText": "点検・不可",
-      "symbol": "×",
-      "available": false,
-      "lotteryAppNum": 0
-    },
-    {
-      "subFacilityId": 629,
-      "subFacilityName": "人工芝SSA",
-      "courtName": "人工芝SSA",
-      "rawSubFacilityName": "ソフトボール場兼少年野球場人工芝第１グラウンド　SSA",
-      "timeSlotType": "午前",
-      "date": "2026-12-09",
-      "startTime": "08:30:00",
-      "endTime": "12:30:00",
-      "status": "3",
-      "statusText": "期間外",
-      "symbol": "-",
-      "available": false,
-      "lotteryAppNum": 0
-    },
-    {
-      "subFacilityId": 629,
-      "subFacilityName": "人工芝SSA",
-      "courtName": "人工芝SSA",
-      "rawSubFacilityName": "ソフトボール場兼少年野球場人工芝第１グラウンド　SSA",
-      "timeSlotType": "午後",
-      "date": "2026-12-09",
-      "startTime": "13:00:00",
-      "endTime": "17:00:00",
-      "status": "3",
-      "statusText": "期間外",
-      "symbol": "-",
-      "available": false,
-      "lotteryAppNum": 0
-    },
-    {
-      "subFacilityId": 630,
-      "subFacilityName": "人工芝SSB",
-      "courtName": "人工芝SSB",
-      "rawSubFacilityName": "ソフトボール場兼少年野球場人工芝第２グラウンド　SSB",
-      "timeSlotType": "午前",
-      "date": "2026-12-09",
-      "startTime": "08:30:00",
-      "endTime": "12:30:00",
-      "status": "3",
-      "statusText": "期間外",
-      "symbol": "-",
-      "available": false,
-      "lotteryAppNum": 0
-    },
-    {
-      "subFacilityId": 630,
-      "subFacilityName": "人工芝SSB",
-      "courtName": "人工芝SSB",
-      "rawSubFacilityName": "ソフトボール場兼少年野球場人工芝第２グラウンド　SSB",
-      "timeSlotType": "午後",
-      "date": "2026-12-09",
-      "startTime": "13:00:00",
-      "endTime": "17:00:00",
-      "status": "3",
-      "statusText": "期間外",
-      "symbol": "-",
-      "available": false,
-      "lotteryAppNum": 0
-    },
-    {
-      "subFacilityId": 631,
-      "subFacilityName": "人工芝SSC",
-      "courtName": "人工芝SSC",
-      "rawSubFacilityName": "ソフトボール場兼少年野球場人工芝第３グラウンド SSC",
-      "timeSlotType": "午前",
-      "date": "2026-12-09",
-      "startTime": "08:30:00",
-      "endTime": "12:30:00",
-      "status": "3",
-      "statusText": "期間外",
-      "symbol": "-",
-      "available": false,
-      "lotteryAppNum": 0
-    },
-    {
-      "subFacilityId": 631,
-      "subFacilityName": "人工芝SSC",
-      "courtName": "人工芝SSC",
-      "rawSubFacilityName": "ソフトボール場兼少年野球場人工芝第３グラウンド SSC",
-      "timeSlotType": "午後",
-      "date": "2026-12-09",
-      "startTime": "13:00:00",
-      "endTime": "17:00:00",
-      "status": "3",
-      "statusText": "期間外",
-      "symbol": "-",
-      "available": false,
-      "lotteryAppNum": 0
-    },
-    {
-      "subFacilityId": 632,
-      "subFacilityName": "天然芝SSD",
-      "courtName": "天然芝SSD",
-      "rawSubFacilityName": "ソフトボール場兼少年野球場天然芝第１グラウンド SSD",
-      "timeSlotType": "午前",
-      "date": "2026-12-09",
-      "startTime": "08:30:00",
-      "endTime": "12:30:00",
-      "status": "3",
-      "statusText": "期間外",
-      "symbol": "-",
-      "available": false,
-      "lotteryAppNum": 0
-    },
-    {
-      "subFacilityId": 632,
-      "subFacilityName": "天然芝SSD",
-      "courtName": "天然芝SSD",
-      "rawSubFacilityName": "ソフトボール場兼少年野球場天然芝第１グラウンド SSD",
-      "timeSlotType": "午後",
-      "date": "2026-12-09",
-      "startTime": "13:00:00",
-      "endTime": "17:00:00",
-      "status": "3",
-      "statusText": "期間外",
-      "symbol": "-",
-      "available": false,
-      "lotteryAppNum": 0
-    },
-    {
-      "subFacilityId": 633,
-      "subFacilityName": "天然芝SSE",
-      "courtName": "天然芝SSE",
-      "rawSubFacilityName": "ソフトボール場兼少年野球場天然芝第２グラウンド SSE",
-      "timeSlotType": "午前",
-      "date": "2026-12-09",
-      "startTime": "08:30:00",
-      "endTime": "12:30:00",
-      "status": "3",
-      "statusText": "期間外",
-      "symbol": "-",
-      "available": false,
-      "lotteryAppNum": 0
-    },
-    {
-      "subFacilityId": 633,
-      "subFacilityName": "天然芝SSE",
-      "courtName": "天然芝SSE",
-      "rawSubFacilityName": "ソフトボール場兼少年野球場天然芝第２グラウンド SSE",
-      "timeSlotType": "午後",
-      "date": "2026-12-09",
-      "startTime": "13:00:00",
-      "endTime": "17:00:00",
-      "status": "3",
-      "statusText": "期間外",
-      "symbol": "-",
-      "available": false,
-      "lotteryAppNum": 0
-    },
-    {
-      "subFacilityId": 268,
-      "subFacilityName": "第２野球場第１グラウンド",
-      "courtName": "第２野球場第１グラウンド",
-      "rawSubFacilityName": "第２野球場第１グラウンド",
-      "timeSlotType": "午前",
-      "date": "2026-12-09",
-      "startTime": "08:30:00",
-      "endTime": "12:30:00",
-      "status": "6",
-      "statusText": "点検・不可",
-      "symbol": "×",
-      "available": false,
-      "lotteryAppNum": 0
-    },
-    {
-      "subFacilityId": 268,
-      "subFacilityName": "第２野球場第１グラウンド",
-      "courtName": "第２野球場第１グラウンド",
-      "rawSubFacilityName": "第２野球場第１グラウンド",
-      "timeSlotType": "午後",
-      "date": "2026-12-09",
-      "startTime": "13:00:00",
-      "endTime": "17:00:00",
-      "status": "6",
-      "statusText": "点検・不可",
-      "symbol": "×",
-      "available": false,
-      "lotteryAppNum": 0
-    },
-    {
-      "subFacilityId": 269,
-      "subFacilityName": "第２野球場第２グラウンド",
-      "courtName": "第２野球場第２グラウンド",
-      "rawSubFacilityName": "第２野球場第２グラウンド",
-      "timeSlotType": "午前",
-      "date": "2026-12-09",
-      "startTime": "08:30:00",
-      "endTime": "12:30:00",
-      "status": "3",
-      "statusText": "期間外",
-      "symbol": "-",
-      "available": false,
-      "lotteryAppNum": 0
-    },
-    {
-      "subFacilityId": 269,
-      "subFacilityName": "第２野球場第２グラウンド",
-      "courtName": "第２野球場第２グラウンド",
-      "rawSubFacilityName": "第２野球場第２グラウンド",
-      "timeSlotType": "午後",
-      "date": "2026-12-09",
-      "startTime": "13:00:00",
-      "endTime": "17:00:00",
-      "status": "3",
-      "statusText": "期間外",
-      "symbol": "-",
-      "available": false,
-      "lotteryAppNum": 0
-    },
-    {
-      "subFacilityId": 270,
-      "subFacilityName": "第２野球場第３グラウンド",
-      "courtName": "第２野球場第３グラウンド",
-      "rawSubFacilityName": "第２野球場第３グラウンド",
-      "timeSlotType": "午前",
-      "date": "2026-12-09",
-      "startTime": "08:30:00",
-      "endTime": "12:30:00",
-      "status": "3",
-      "statusText": "期間外",
-      "symbol": "-",
-      "available": false,
-      "lotteryAppNum": 0
-    },
-    {
-      "subFacilityId": 270,
-      "subFacilityName": "第２野球場第３グラウンド",
-      "courtName": "第２野球場第３グラウンド",
-      "rawSubFacilityName": "第２野球場第３グラウンド",
-      "timeSlotType": "午後",
-      "date": "2026-12-09",
-      "startTime": "13:00:00",
-      "endTime": "17:00:00",
-      "status": "3",
-      "statusText": "期間外",
-      "symbol": "-",
-      "available": false,
-      "lotteryAppNum": 0
-    },
-    {
-      "subFacilityId": 273,
-      "subFacilityName": "第２野球場第６グラウンド",
-      "courtName": "第２野球場第６グラウンド",
-      "rawSubFacilityName": "第２野球場第６グラウンド",
-      "timeSlotType": "午前",
-      "date": "2026-12-09",
-      "startTime": "08:30:00",
-      "endTime": "12:30:00",
-      "status": "6",
-      "statusText": "点検・不可",
-      "symbol": "×",
-      "available": false,
-      "lotteryAppNum": 0
-    },
-    {
-      "subFacilityId": 273,
-      "subFacilityName": "第２野球場第６グラウンド",
-      "courtName": "第２野球場第６グラウンド",
-      "rawSubFacilityName": "第２野球場第６グラウンド",
-      "timeSlotType": "午後",
-      "date": "2026-12-09",
-      "startTime": "13:00:00",
-      "endTime": "17:00:00",
-      "status": "6",
-      "statusText": "点検・不可",
-      "symbol": "×",
-      "available": false,
-      "lotteryAppNum": 0
-    },
-    {
-      "subFacilityId": 274,
-      "subFacilityName": "第２野球場第７グラウンド",
-      "courtName": "第２野球場第７グラウンド",
-      "rawSubFacilityName": "第２野球場第７グラウンド",
-      "timeSlotType": "午前",
-      "date": "2026-12-09",
-      "startTime": "08:30:00",
-      "endTime": "12:30:00",
-      "status": "6",
-      "statusText": "点検・不可",
-      "symbol": "×",
-      "available": false,
-      "lotteryAppNum": 0
-    },
-    {
-      "subFacilityId": 274,
-      "subFacilityName": "第２野球場第７グラウンド",
-      "courtName": "第２野球場第７グラウンド",
-      "rawSubFacilityName": "第２野球場第７グラウンド",
-      "timeSlotType": "午後",
-      "date": "2026-12-09",
-      "startTime": "13:00:00",
-      "endTime": "17:00:00",
-      "status": "6",
-      "statusText": "点検・不可",
-      "symbol": "×",
-      "available": false,
-      "lotteryAppNum": 0
-    },
-    {
-      "subFacilityId": 303,
-      "subFacilityName": "ソフトボール場第５グラウンド",
-      "courtName": "ソフトボール場第５グラウンド",
-      "rawSubFacilityName": "ソフトボール場第５グラウンド",
-      "timeSlotType": "午前",
       "date": "2026-12-10",
       "startTime": "08:30:00",
       "endTime": "12:30:00",
@@ -437,10 +77,10 @@
       "date": "2026-12-10",
       "startTime": "08:30:00",
       "endTime": "12:30:00",
-      "status": "1",
-      "statusText": "空き",
-      "symbol": "○",
-      "available": true,
+      "status": "2",
+      "statusText": "電話受付",
+      "symbol": "☎",
+      "available": false,
       "lotteryAppNum": 0
     },
     {
@@ -452,10 +92,10 @@
       "date": "2026-12-10",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "1",
-      "statusText": "空き",
-      "symbol": "○",
-      "available": true,
+      "status": "2",
+      "statusText": "電話受付",
+      "symbol": "☎",
+      "available": false,
       "lotteryAppNum": 0
     },
     {
@@ -467,10 +107,10 @@
       "date": "2026-12-10",
       "startTime": "08:30:00",
       "endTime": "12:30:00",
-      "status": "1",
-      "statusText": "空き",
-      "symbol": "○",
-      "available": true,
+      "status": "2",
+      "statusText": "電話受付",
+      "symbol": "☎",
+      "available": false,
       "lotteryAppNum": 0
     },
     {
@@ -482,10 +122,10 @@
       "date": "2026-12-10",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "1",
-      "statusText": "空き",
-      "symbol": "○",
-      "available": true,
+      "status": "2",
+      "statusText": "電話受付",
+      "symbol": "☎",
+      "available": false,
       "lotteryAppNum": 0
     },
     {
@@ -497,10 +137,10 @@
       "date": "2026-12-10",
       "startTime": "08:30:00",
       "endTime": "12:30:00",
-      "status": "1",
-      "statusText": "空き",
-      "symbol": "○",
-      "available": true,
+      "status": "2",
+      "statusText": "電話受付",
+      "symbol": "☎",
+      "available": false,
       "lotteryAppNum": 0
     },
     {
@@ -512,10 +152,10 @@
       "date": "2026-12-10",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "1",
-      "statusText": "空き",
-      "symbol": "○",
-      "available": true,
+      "status": "2",
+      "statusText": "電話受付",
+      "symbol": "☎",
+      "available": false,
       "lotteryAppNum": 0
     },
     {
@@ -527,10 +167,10 @@
       "date": "2026-12-10",
       "startTime": "08:30:00",
       "endTime": "12:30:00",
-      "status": "1",
-      "statusText": "空き",
-      "symbol": "○",
-      "available": true,
+      "status": "2",
+      "statusText": "電話受付",
+      "symbol": "☎",
+      "available": false,
       "lotteryAppNum": 0
     },
     {
@@ -542,10 +182,10 @@
       "date": "2026-12-10",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "1",
-      "statusText": "空き",
-      "symbol": "○",
-      "available": true,
+      "status": "2",
+      "statusText": "電話受付",
+      "symbol": "☎",
+      "available": false,
       "lotteryAppNum": 0
     },
     {
@@ -557,10 +197,10 @@
       "date": "2026-12-10",
       "startTime": "08:30:00",
       "endTime": "12:30:00",
-      "status": "1",
-      "statusText": "空き",
-      "symbol": "○",
-      "available": true,
+      "status": "2",
+      "statusText": "電話受付",
+      "symbol": "☎",
+      "available": false,
       "lotteryAppNum": 0
     },
     {
@@ -572,10 +212,10 @@
       "date": "2026-12-10",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "1",
-      "statusText": "空き",
-      "symbol": "○",
-      "available": true,
+      "status": "2",
+      "statusText": "電話受付",
+      "symbol": "☎",
+      "available": false,
       "lotteryAppNum": 0
     },
     {
@@ -6587,10 +6227,10 @@
       "date": "2026-12-27",
       "startTime": "08:30:00",
       "endTime": "12:30:00",
-      "status": "1",
-      "statusText": "空き",
-      "symbol": "○",
-      "available": true,
+      "status": "8",
+      "statusText": "予約済",
+      "symbol": "×",
+      "available": false,
       "lotteryAppNum": 1
     },
     {
@@ -6662,10 +6302,10 @@
       "date": "2026-12-27",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "1",
-      "statusText": "空き",
-      "symbol": "○",
-      "available": true,
+      "status": "8",
+      "statusText": "予約済",
+      "symbol": "×",
+      "available": false,
       "lotteryAppNum": 1
     },
     {
@@ -11976,7 +11616,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 13
+      "lotteryAppNum": 16
     },
     {
       "subFacilityId": 630,
@@ -12006,7 +11646,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 13
+      "lotteryAppNum": 15
     },
     {
       "subFacilityId": 631,
@@ -12021,7 +11661,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 9
+      "lotteryAppNum": 10
     },
     {
       "subFacilityId": 631,
@@ -12036,7 +11676,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 11
+      "lotteryAppNum": 14
     },
     {
       "subFacilityId": 632,
@@ -12066,7 +11706,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 13
+      "lotteryAppNum": 16
     },
     {
       "subFacilityId": 633,
@@ -12186,7 +11826,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 11
+      "lotteryAppNum": 14
     },
     {
       "subFacilityId": 273,
@@ -12246,7 +11886,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 5
+      "lotteryAppNum": 6
     },
     {
       "subFacilityId": 303,
@@ -13941,7 +13581,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 31
+      "lotteryAppNum": 32
     },
     {
       "subFacilityId": 269,
@@ -14001,7 +13641,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 8
+      "lotteryAppNum": 9
     },
     {
       "subFacilityId": 273,
@@ -14166,7 +13806,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 25
+      "lotteryAppNum": 27
     },
     {
       "subFacilityId": 631,
@@ -14196,7 +13836,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 26
+      "lotteryAppNum": 27
     },
     {
       "subFacilityId": 632,
@@ -14226,7 +13866,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 19
+      "lotteryAppNum": 27
     },
     {
       "subFacilityId": 633,
@@ -14256,7 +13896,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 21
+      "lotteryAppNum": 28
     },
     {
       "subFacilityId": 268,
@@ -14316,7 +13956,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 20
+      "lotteryAppNum": 27
     },
     {
       "subFacilityId": 270,
@@ -14346,7 +13986,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 20
+      "lotteryAppNum": 27
     },
     {
       "subFacilityId": 273,
@@ -16326,7 +15966,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 12
+      "lotteryAppNum": 15
     },
     {
       "subFacilityId": 631,
@@ -16356,7 +15996,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 11
+      "lotteryAppNum": 14
     },
     {
       "subFacilityId": 632,
@@ -16386,7 +16026,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 11
+      "lotteryAppNum": 14
     },
     {
       "subFacilityId": 633,
@@ -16416,67 +16056,67 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 11
-    },
-    {
-      "subFacilityId": 268,
-      "subFacilityName": "第２野球場第１グラウンド",
-      "courtName": "第２野球場第１グラウンド",
-      "rawSubFacilityName": "第２野球場第１グラウンド",
-      "timeSlotType": "午前",
-      "date": "2027-01-23",
-      "startTime": "08:30:00",
-      "endTime": "12:30:00",
-      "status": "6",
-      "statusText": "点検・不可",
-      "symbol": "×",
-      "available": false,
-      "lotteryAppNum": 0
-    },
-    {
-      "subFacilityId": 268,
-      "subFacilityName": "第２野球場第１グラウンド",
-      "courtName": "第２野球場第１グラウンド",
-      "rawSubFacilityName": "第２野球場第１グラウンド",
-      "timeSlotType": "午後",
-      "date": "2027-01-23",
-      "startTime": "13:00:00",
-      "endTime": "17:00:00",
-      "status": "6",
-      "statusText": "点検・不可",
-      "symbol": "×",
-      "available": false,
-      "lotteryAppNum": 0
-    },
-    {
-      "subFacilityId": 269,
-      "subFacilityName": "第２野球場第２グラウンド",
-      "courtName": "第２野球場第２グラウンド",
-      "rawSubFacilityName": "第２野球場第２グラウンド",
-      "timeSlotType": "午前",
-      "date": "2027-01-23",
-      "startTime": "08:30:00",
-      "endTime": "12:30:00",
-      "status": "4",
-      "statusText": "抽選受付",
-      "symbol": "△",
-      "available": true,
-      "lotteryAppNum": 11
-    },
-    {
-      "subFacilityId": 269,
-      "subFacilityName": "第２野球場第２グラウンド",
-      "courtName": "第２野球場第２グラウンド",
-      "rawSubFacilityName": "第２野球場第２グラウンド",
-      "timeSlotType": "午後",
-      "date": "2027-01-23",
-      "startTime": "13:00:00",
-      "endTime": "17:00:00",
-      "status": "4",
-      "statusText": "抽選受付",
-      "symbol": "△",
-      "available": true,
       "lotteryAppNum": 14
+    },
+    {
+      "subFacilityId": 268,
+      "subFacilityName": "第２野球場第１グラウンド",
+      "courtName": "第２野球場第１グラウンド",
+      "rawSubFacilityName": "第２野球場第１グラウンド",
+      "timeSlotType": "午前",
+      "date": "2027-01-23",
+      "startTime": "08:30:00",
+      "endTime": "12:30:00",
+      "status": "6",
+      "statusText": "点検・不可",
+      "symbol": "×",
+      "available": false,
+      "lotteryAppNum": 0
+    },
+    {
+      "subFacilityId": 268,
+      "subFacilityName": "第２野球場第１グラウンド",
+      "courtName": "第２野球場第１グラウンド",
+      "rawSubFacilityName": "第２野球場第１グラウンド",
+      "timeSlotType": "午後",
+      "date": "2027-01-23",
+      "startTime": "13:00:00",
+      "endTime": "17:00:00",
+      "status": "6",
+      "statusText": "点検・不可",
+      "symbol": "×",
+      "available": false,
+      "lotteryAppNum": 0
+    },
+    {
+      "subFacilityId": 269,
+      "subFacilityName": "第２野球場第２グラウンド",
+      "courtName": "第２野球場第２グラウンド",
+      "rawSubFacilityName": "第２野球場第２グラウンド",
+      "timeSlotType": "午前",
+      "date": "2027-01-23",
+      "startTime": "08:30:00",
+      "endTime": "12:30:00",
+      "status": "4",
+      "statusText": "抽選受付",
+      "symbol": "△",
+      "available": true,
+      "lotteryAppNum": 11
+    },
+    {
+      "subFacilityId": 269,
+      "subFacilityName": "第２野球場第２グラウンド",
+      "courtName": "第２野球場第２グラウンド",
+      "rawSubFacilityName": "第２野球場第２グラウンド",
+      "timeSlotType": "午後",
+      "date": "2027-01-23",
+      "startTime": "13:00:00",
+      "endTime": "17:00:00",
+      "status": "4",
+      "statusText": "抽選受付",
+      "symbol": "△",
+      "available": true,
+      "lotteryAppNum": 15
     },
     {
       "subFacilityId": 270,
@@ -16716,7 +16356,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 17
+      "lotteryAppNum": 21
     },
     {
       "subFacilityId": 632,
@@ -16746,7 +16386,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 13
+      "lotteryAppNum": 19
     },
     {
       "subFacilityId": 633,
@@ -16776,7 +16416,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 14
+      "lotteryAppNum": 20
     },
     {
       "subFacilityId": 268,
@@ -16836,7 +16476,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 18
+      "lotteryAppNum": 22
     },
     {
       "subFacilityId": 270,
@@ -18816,7 +18456,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 9
+      "lotteryAppNum": 12
     },
     {
       "subFacilityId": 630,
@@ -18831,7 +18471,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 9
+      "lotteryAppNum": 11
     },
     {
       "subFacilityId": 630,
@@ -18846,7 +18486,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 11
+      "lotteryAppNum": 12
     },
     {
       "subFacilityId": 631,
@@ -18906,7 +18546,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 9
+      "lotteryAppNum": 13
     },
     {
       "subFacilityId": 633,
@@ -18936,7 +18576,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 12
+      "lotteryAppNum": 13
     },
     {
       "subFacilityId": 268,
@@ -18996,7 +18636,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 9
+      "lotteryAppNum": 13
     },
     {
       "subFacilityId": 270,
@@ -19026,7 +18666,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 10
+      "lotteryAppNum": 13
     },
     {
       "subFacilityId": 273,
@@ -19161,7 +18801,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 27
+      "lotteryAppNum": 28
     },
     {
       "subFacilityId": 629,
@@ -19191,7 +18831,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 28
+      "lotteryAppNum": 29
     },
     {
       "subFacilityId": 630,
@@ -19206,7 +18846,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 16
+      "lotteryAppNum": 17
     },
     {
       "subFacilityId": 631,
@@ -19221,7 +18861,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 28
+      "lotteryAppNum": 29
     },
     {
       "subFacilityId": 631,
@@ -19401,7 +19041,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 47
+      "lotteryAppNum": 48
     },
     {
       "subFacilityId": 273,
@@ -21600,6 +21240,366 @@
       "rawSubFacilityName": "第２野球場第７グラウンド",
       "timeSlotType": "午後",
       "date": "2027-02-06",
+      "startTime": "13:00:00",
+      "endTime": "17:00:00",
+      "status": "3",
+      "statusText": "期間外",
+      "symbol": "-",
+      "available": false,
+      "lotteryAppNum": 0
+    },
+    {
+      "subFacilityId": 303,
+      "subFacilityName": "ソフトボール場第５グラウンド",
+      "courtName": "ソフトボール場第５グラウンド",
+      "rawSubFacilityName": "ソフトボール場第５グラウンド",
+      "timeSlotType": "午前",
+      "date": "2027-02-07",
+      "startTime": "08:30:00",
+      "endTime": "12:30:00",
+      "status": "6",
+      "statusText": "点検・不可",
+      "symbol": "×",
+      "available": false,
+      "lotteryAppNum": 0
+    },
+    {
+      "subFacilityId": 303,
+      "subFacilityName": "ソフトボール場第５グラウンド",
+      "courtName": "ソフトボール場第５グラウンド",
+      "rawSubFacilityName": "ソフトボール場第５グラウンド",
+      "timeSlotType": "午後",
+      "date": "2027-02-07",
+      "startTime": "13:00:00",
+      "endTime": "17:00:00",
+      "status": "6",
+      "statusText": "点検・不可",
+      "symbol": "×",
+      "available": false,
+      "lotteryAppNum": 0
+    },
+    {
+      "subFacilityId": 304,
+      "subFacilityName": "ソフトボール場第６グラウンド",
+      "courtName": "ソフトボール場第６グラウンド",
+      "rawSubFacilityName": "ソフトボール場第６グラウンド",
+      "timeSlotType": "午前",
+      "date": "2027-02-07",
+      "startTime": "08:30:00",
+      "endTime": "12:30:00",
+      "status": "6",
+      "statusText": "点検・不可",
+      "symbol": "×",
+      "available": false,
+      "lotteryAppNum": 0
+    },
+    {
+      "subFacilityId": 304,
+      "subFacilityName": "ソフトボール場第６グラウンド",
+      "courtName": "ソフトボール場第６グラウンド",
+      "rawSubFacilityName": "ソフトボール場第６グラウンド",
+      "timeSlotType": "午後",
+      "date": "2027-02-07",
+      "startTime": "13:00:00",
+      "endTime": "17:00:00",
+      "status": "6",
+      "statusText": "点検・不可",
+      "symbol": "×",
+      "available": false,
+      "lotteryAppNum": 0
+    },
+    {
+      "subFacilityId": 629,
+      "subFacilityName": "人工芝SSA",
+      "courtName": "人工芝SSA",
+      "rawSubFacilityName": "ソフトボール場兼少年野球場人工芝第１グラウンド　SSA",
+      "timeSlotType": "午前",
+      "date": "2027-02-07",
+      "startTime": "08:30:00",
+      "endTime": "12:30:00",
+      "status": "3",
+      "statusText": "期間外",
+      "symbol": "-",
+      "available": false,
+      "lotteryAppNum": 0
+    },
+    {
+      "subFacilityId": 629,
+      "subFacilityName": "人工芝SSA",
+      "courtName": "人工芝SSA",
+      "rawSubFacilityName": "ソフトボール場兼少年野球場人工芝第１グラウンド　SSA",
+      "timeSlotType": "午後",
+      "date": "2027-02-07",
+      "startTime": "13:00:00",
+      "endTime": "17:00:00",
+      "status": "3",
+      "statusText": "期間外",
+      "symbol": "-",
+      "available": false,
+      "lotteryAppNum": 0
+    },
+    {
+      "subFacilityId": 630,
+      "subFacilityName": "人工芝SSB",
+      "courtName": "人工芝SSB",
+      "rawSubFacilityName": "ソフトボール場兼少年野球場人工芝第２グラウンド　SSB",
+      "timeSlotType": "午前",
+      "date": "2027-02-07",
+      "startTime": "08:30:00",
+      "endTime": "12:30:00",
+      "status": "3",
+      "statusText": "期間外",
+      "symbol": "-",
+      "available": false,
+      "lotteryAppNum": 0
+    },
+    {
+      "subFacilityId": 630,
+      "subFacilityName": "人工芝SSB",
+      "courtName": "人工芝SSB",
+      "rawSubFacilityName": "ソフトボール場兼少年野球場人工芝第２グラウンド　SSB",
+      "timeSlotType": "午後",
+      "date": "2027-02-07",
+      "startTime": "13:00:00",
+      "endTime": "17:00:00",
+      "status": "3",
+      "statusText": "期間外",
+      "symbol": "-",
+      "available": false,
+      "lotteryAppNum": 0
+    },
+    {
+      "subFacilityId": 631,
+      "subFacilityName": "人工芝SSC",
+      "courtName": "人工芝SSC",
+      "rawSubFacilityName": "ソフトボール場兼少年野球場人工芝第３グラウンド SSC",
+      "timeSlotType": "午前",
+      "date": "2027-02-07",
+      "startTime": "08:30:00",
+      "endTime": "12:30:00",
+      "status": "3",
+      "statusText": "期間外",
+      "symbol": "-",
+      "available": false,
+      "lotteryAppNum": 0
+    },
+    {
+      "subFacilityId": 631,
+      "subFacilityName": "人工芝SSC",
+      "courtName": "人工芝SSC",
+      "rawSubFacilityName": "ソフトボール場兼少年野球場人工芝第３グラウンド SSC",
+      "timeSlotType": "午後",
+      "date": "2027-02-07",
+      "startTime": "13:00:00",
+      "endTime": "17:00:00",
+      "status": "3",
+      "statusText": "期間外",
+      "symbol": "-",
+      "available": false,
+      "lotteryAppNum": 0
+    },
+    {
+      "subFacilityId": 632,
+      "subFacilityName": "天然芝SSD",
+      "courtName": "天然芝SSD",
+      "rawSubFacilityName": "ソフトボール場兼少年野球場天然芝第１グラウンド SSD",
+      "timeSlotType": "午前",
+      "date": "2027-02-07",
+      "startTime": "08:30:00",
+      "endTime": "12:30:00",
+      "status": "3",
+      "statusText": "期間外",
+      "symbol": "-",
+      "available": false,
+      "lotteryAppNum": 0
+    },
+    {
+      "subFacilityId": 632,
+      "subFacilityName": "天然芝SSD",
+      "courtName": "天然芝SSD",
+      "rawSubFacilityName": "ソフトボール場兼少年野球場天然芝第１グラウンド SSD",
+      "timeSlotType": "午後",
+      "date": "2027-02-07",
+      "startTime": "13:00:00",
+      "endTime": "17:00:00",
+      "status": "3",
+      "statusText": "期間外",
+      "symbol": "-",
+      "available": false,
+      "lotteryAppNum": 0
+    },
+    {
+      "subFacilityId": 633,
+      "subFacilityName": "天然芝SSE",
+      "courtName": "天然芝SSE",
+      "rawSubFacilityName": "ソフトボール場兼少年野球場天然芝第２グラウンド SSE",
+      "timeSlotType": "午前",
+      "date": "2027-02-07",
+      "startTime": "08:30:00",
+      "endTime": "12:30:00",
+      "status": "3",
+      "statusText": "期間外",
+      "symbol": "-",
+      "available": false,
+      "lotteryAppNum": 0
+    },
+    {
+      "subFacilityId": 633,
+      "subFacilityName": "天然芝SSE",
+      "courtName": "天然芝SSE",
+      "rawSubFacilityName": "ソフトボール場兼少年野球場天然芝第２グラウンド SSE",
+      "timeSlotType": "午後",
+      "date": "2027-02-07",
+      "startTime": "13:00:00",
+      "endTime": "17:00:00",
+      "status": "3",
+      "statusText": "期間外",
+      "symbol": "-",
+      "available": false,
+      "lotteryAppNum": 0
+    },
+    {
+      "subFacilityId": 268,
+      "subFacilityName": "第２野球場第１グラウンド",
+      "courtName": "第２野球場第１グラウンド",
+      "rawSubFacilityName": "第２野球場第１グラウンド",
+      "timeSlotType": "午前",
+      "date": "2027-02-07",
+      "startTime": "08:30:00",
+      "endTime": "12:30:00",
+      "status": "3",
+      "statusText": "期間外",
+      "symbol": "-",
+      "available": false,
+      "lotteryAppNum": 0
+    },
+    {
+      "subFacilityId": 268,
+      "subFacilityName": "第２野球場第１グラウンド",
+      "courtName": "第２野球場第１グラウンド",
+      "rawSubFacilityName": "第２野球場第１グラウンド",
+      "timeSlotType": "午後",
+      "date": "2027-02-07",
+      "startTime": "13:00:00",
+      "endTime": "17:00:00",
+      "status": "3",
+      "statusText": "期間外",
+      "symbol": "-",
+      "available": false,
+      "lotteryAppNum": 0
+    },
+    {
+      "subFacilityId": 269,
+      "subFacilityName": "第２野球場第２グラウンド",
+      "courtName": "第２野球場第２グラウンド",
+      "rawSubFacilityName": "第２野球場第２グラウンド",
+      "timeSlotType": "午前",
+      "date": "2027-02-07",
+      "startTime": "08:30:00",
+      "endTime": "12:30:00",
+      "status": "3",
+      "statusText": "期間外",
+      "symbol": "-",
+      "available": false,
+      "lotteryAppNum": 0
+    },
+    {
+      "subFacilityId": 269,
+      "subFacilityName": "第２野球場第２グラウンド",
+      "courtName": "第２野球場第２グラウンド",
+      "rawSubFacilityName": "第２野球場第２グラウンド",
+      "timeSlotType": "午後",
+      "date": "2027-02-07",
+      "startTime": "13:00:00",
+      "endTime": "17:00:00",
+      "status": "3",
+      "statusText": "期間外",
+      "symbol": "-",
+      "available": false,
+      "lotteryAppNum": 0
+    },
+    {
+      "subFacilityId": 270,
+      "subFacilityName": "第２野球場第３グラウンド",
+      "courtName": "第２野球場第３グラウンド",
+      "rawSubFacilityName": "第２野球場第３グラウンド",
+      "timeSlotType": "午前",
+      "date": "2027-02-07",
+      "startTime": "08:30:00",
+      "endTime": "12:30:00",
+      "status": "3",
+      "statusText": "期間外",
+      "symbol": "-",
+      "available": false,
+      "lotteryAppNum": 0
+    },
+    {
+      "subFacilityId": 270,
+      "subFacilityName": "第２野球場第３グラウンド",
+      "courtName": "第２野球場第３グラウンド",
+      "rawSubFacilityName": "第２野球場第３グラウンド",
+      "timeSlotType": "午後",
+      "date": "2027-02-07",
+      "startTime": "13:00:00",
+      "endTime": "17:00:00",
+      "status": "3",
+      "statusText": "期間外",
+      "symbol": "-",
+      "available": false,
+      "lotteryAppNum": 0
+    },
+    {
+      "subFacilityId": 273,
+      "subFacilityName": "第２野球場第６グラウンド",
+      "courtName": "第２野球場第６グラウンド",
+      "rawSubFacilityName": "第２野球場第６グラウンド",
+      "timeSlotType": "午前",
+      "date": "2027-02-07",
+      "startTime": "08:30:00",
+      "endTime": "12:30:00",
+      "status": "3",
+      "statusText": "期間外",
+      "symbol": "-",
+      "available": false,
+      "lotteryAppNum": 0
+    },
+    {
+      "subFacilityId": 273,
+      "subFacilityName": "第２野球場第６グラウンド",
+      "courtName": "第２野球場第６グラウンド",
+      "rawSubFacilityName": "第２野球場第６グラウンド",
+      "timeSlotType": "午後",
+      "date": "2027-02-07",
+      "startTime": "13:00:00",
+      "endTime": "17:00:00",
+      "status": "3",
+      "statusText": "期間外",
+      "symbol": "-",
+      "available": false,
+      "lotteryAppNum": 0
+    },
+    {
+      "subFacilityId": 274,
+      "subFacilityName": "第２野球場第７グラウンド",
+      "courtName": "第２野球場第７グラウンド",
+      "rawSubFacilityName": "第２野球場第７グラウンド",
+      "timeSlotType": "午前",
+      "date": "2027-02-07",
+      "startTime": "08:30:00",
+      "endTime": "12:30:00",
+      "status": "3",
+      "statusText": "期間外",
+      "symbol": "-",
+      "available": false,
+      "lotteryAppNum": 0
+    },
+    {
+      "subFacilityId": 274,
+      "subFacilityName": "第２野球場第７グラウンド",
+      "courtName": "第２野球場第７グラウンド",
+      "rawSubFacilityName": "第２野球場第７グラウンド",
+      "timeSlotType": "午後",
+      "date": "2027-02-07",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
       "status": "3",
