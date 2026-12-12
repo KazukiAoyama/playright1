@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12 11:11:58 JST",
+  "updatedAt": "2026-12-12 11:42:40 JST",
   "facilityCategory": "さいたま市公共施設予約システム（少年野球場・ソフトボール場）",
   "targetUrl": "https://saitama.rsv.ws-scs.jp/web/rsvWTransInstSrchBuildAction.do",
   "targetGrounds": [
@@ -57,7 +57,7 @@
     }
   ],
   "totalSlots": 3472,
-  "availableSlotsCount": 804,
+  "availableSlotsCount": 806,
   "weekendHolidaySlots": 1008,
   "weekendHolidayAvailable": 21,
   "data": [
@@ -12040,10 +12040,10 @@
       "holidayName": "",
       "startTime": "09:00:00",
       "endTime": "13:00:00",
-      "status": "full",
-      "statusText": "予約あり",
-      "symbol": "×",
-      "available": false
+      "status": "available",
+      "statusText": "空き",
+      "symbol": "○",
+      "available": true
     },
     {
       "groundName": "浦和総合運動場",
@@ -13832,10 +13832,10 @@
       "holidayName": "",
       "startTime": "09:00:00",
       "endTime": "13:00:00",
-      "status": "full",
-      "statusText": "予約あり",
-      "symbol": "×",
-      "available": false
+      "status": "available",
+      "statusText": "空き",
+      "symbol": "○",
+      "available": true
     },
     {
       "groundName": "浦和総合運動場",
