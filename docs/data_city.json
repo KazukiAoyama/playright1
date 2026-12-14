@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14 11:12:42 JST",
+  "updatedAt": "2026-12-14 11:41:59 JST",
   "facilityCategory": "さいたま市公共施設予約システム（少年野球場・ソフトボール場）",
   "targetUrl": "https://saitama.rsv.ws-scs.jp/web/rsvWTransInstSrchBuildAction.do",
   "targetGrounds": [
@@ -57,9 +57,9 @@
     }
   ],
   "totalSlots": 3472,
-  "availableSlotsCount": 777,
+  "availableSlotsCount": 773,
   "weekendHolidaySlots": 1008,
-  "weekendHolidayAvailable": 18,
+  "weekendHolidayAvailable": 14,
   "data": [
     {
       "groundName": "さくら草公園",
@@ -55432,10 +55432,10 @@
       "holidayName": "",
       "startTime": "07:00:00",
       "endTime": "09:00:00",
-      "status": "partial",
-      "statusText": "一部空き",
-      "symbol": "△",
-      "available": true
+      "status": "full",
+      "statusText": "予約あり",
+      "symbol": "×",
+      "available": false
     },
     {
       "groundName": "西堀高沼公園",
@@ -55448,10 +55448,10 @@
       "holidayName": "",
       "startTime": "09:00:00",
       "endTime": "12:00:00",
-      "status": "partial",
-      "statusText": "一部空き",
-      "symbol": "△",
-      "available": true
+      "status": "full",
+      "statusText": "予約あり",
+      "symbol": "×",
+      "available": false
     },
     {
       "groundName": "西堀高沼公園",
@@ -55464,10 +55464,10 @@
       "holidayName": "",
       "startTime": "12:00:00",
       "endTime": "15:00:00",
-      "status": "partial",
-      "statusText": "一部空き",
-      "symbol": "△",
-      "available": true
+      "status": "full",
+      "statusText": "予約あり",
+      "symbol": "×",
+      "available": false
     },
     {
       "groundName": "西堀高沼公園",
@@ -55480,10 +55480,10 @@
       "holidayName": "",
       "startTime": "15:00:00",
       "endTime": "18:00:00",
-      "status": "partial",
-      "statusText": "一部空き",
-      "symbol": "△",
-      "available": true
+      "status": "full",
+      "statusText": "予約あり",
+      "symbol": "×",
+      "available": false
     },
     {
       "groundName": "西遊馬公園",
