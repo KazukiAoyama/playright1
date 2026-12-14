@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14 13:12:01 JST",
+  "updatedAt": "2026-12-14 13:42:49 JST",
   "facilityCategory": "さいたま市公共施設予約システム（少年野球場・ソフトボール場）",
   "targetUrl": "https://saitama.rsv.ws-scs.jp/web/rsvWTransInstSrchBuildAction.do",
   "targetGrounds": [
@@ -57,7 +57,7 @@
     }
   ],
   "totalSlots": 3472,
-  "availableSlotsCount": 773,
+  "availableSlotsCount": 764,
   "weekendHolidaySlots": 1008,
   "weekendHolidayAvailable": 14,
   "data": [
@@ -11944,10 +11944,10 @@
       "holidayName": "",
       "startTime": "09:00:00",
       "endTime": "13:00:00",
-      "status": "available",
-      "statusText": "空き",
-      "symbol": "○",
-      "available": true
+      "status": "unavailable",
+      "statusText": "期間外",
+      "symbol": "-",
+      "available": false
     },
     {
       "groundName": "宝来運動公園",
@@ -11960,10 +11960,10 @@
       "holidayName": "",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "available",
-      "statusText": "空き",
-      "symbol": "○",
-      "available": true
+      "status": "unavailable",
+      "statusText": "期間外",
+      "symbol": "-",
+      "available": false
     },
     {
       "groundName": "宝来運動公園",
@@ -11976,10 +11976,10 @@
       "holidayName": "",
       "startTime": "09:00:00",
       "endTime": "13:00:00",
-      "status": "available",
-      "statusText": "空き",
-      "symbol": "○",
-      "available": true
+      "status": "unavailable",
+      "statusText": "期間外",
+      "symbol": "-",
+      "available": false
     },
     {
       "groundName": "宝来運動公園",
@@ -11992,24 +11992,8 @@
       "holidayName": "",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "available",
-      "statusText": "空き",
-      "symbol": "○",
-      "available": true
-    },
-    {
-      "groundName": "浦和総合運動場",
-      "subFacilityName": "浦和総合運動場 一般競技場全面",
-      "courtName": "一般競技場全面",
-      "timeSlotType": "午前",
-      "date": "2026-12-14",
-      "dayOfWeek": "月",
-      "isWeekendOrHoliday": false,
-      "holidayName": "",
-      "startTime": "09:00:00",
-      "endTime": "13:00:00",
-      "status": "closed",
-      "statusText": "休館/保守",
+      "status": "unavailable",
+      "statusText": "期間外",
       "symbol": "-",
       "available": false
     },
@@ -12017,6 +12001,22 @@
       "groundName": "浦和総合運動場",
       "subFacilityName": "浦和総合運動場 一般競技場全面",
       "courtName": "一般競技場全面",
+      "timeSlotType": "午前",
+      "date": "2026-12-14",
+      "dayOfWeek": "月",
+      "isWeekendOrHoliday": false,
+      "holidayName": "",
+      "startTime": "09:00:00",
+      "endTime": "13:00:00",
+      "status": "full",
+      "statusText": "予約あり",
+      "symbol": "×",
+      "available": false
+    },
+    {
+      "groundName": "浦和総合運動場",
+      "subFacilityName": "浦和総合運動場 一般競技場全面",
+      "courtName": "一般競技場全面",
       "timeSlotType": "午後",
       "date": "2026-12-14",
       "dayOfWeek": "月",
@@ -12040,10 +12040,10 @@
       "holidayName": "",
       "startTime": "09:00:00",
       "endTime": "13:00:00",
-      "status": "available",
-      "statusText": "空き",
-      "symbol": "○",
-      "available": true
+      "status": "unavailable",
+      "statusText": "期間外",
+      "symbol": "-",
+      "available": false
     },
     {
       "groundName": "浦和総合運動場",
@@ -12056,9 +12056,9 @@
       "holidayName": "",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "full",
-      "statusText": "予約あり",
-      "symbol": "×",
+      "status": "unavailable",
+      "statusText": "期間外",
+      "symbol": "-",
       "available": false
     },
     {
@@ -12488,10 +12488,10 @@
       "holidayName": "",
       "startTime": "09:00:00",
       "endTime": "13:00:00",
-      "status": "available",
-      "statusText": "空き",
-      "symbol": "○",
-      "available": true
+      "status": "unavailable",
+      "statusText": "期間外",
+      "symbol": "-",
+      "available": false
     },
     {
       "groundName": "西遊馬公園",
@@ -12504,10 +12504,10 @@
       "holidayName": "",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "available",
-      "statusText": "空き",
-      "symbol": "○",
-      "available": true
+      "status": "unavailable",
+      "statusText": "期間外",
+      "symbol": "-",
+      "available": false
     },
     {
       "groundName": "西遊馬公園",
@@ -12520,10 +12520,10 @@
       "holidayName": "",
       "startTime": "09:00:00",
       "endTime": "13:00:00",
-      "status": "available",
-      "statusText": "空き",
-      "symbol": "○",
-      "available": true
+      "status": "unavailable",
+      "statusText": "期間外",
+      "symbol": "-",
+      "available": false
     },
     {
       "groundName": "西遊馬公園",
@@ -12536,47 +12536,15 @@
       "holidayName": "",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "available",
-      "statusText": "空き",
-      "symbol": "○",
-      "available": true
+      "status": "unavailable",
+      "statusText": "期間外",
+      "symbol": "-",
+      "available": false
     },
     {
       "groundName": "見沼臨時グラウンド",
       "subFacilityName": "見沼臨時グラウンド 野球場Ａ面",
       "courtName": "野球場Ａ面",
-      "timeSlotType": "午前",
-      "date": "2026-12-14",
-      "dayOfWeek": "月",
-      "isWeekendOrHoliday": false,
-      "holidayName": "",
-      "startTime": "09:00:00",
-      "endTime": "13:00:00",
-      "status": "available",
-      "statusText": "空き",
-      "symbol": "○",
-      "available": true
-    },
-    {
-      "groundName": "見沼臨時グラウンド",
-      "subFacilityName": "見沼臨時グラウンド 野球場Ａ面",
-      "courtName": "野球場Ａ面",
-      "timeSlotType": "午後",
-      "date": "2026-12-14",
-      "dayOfWeek": "月",
-      "isWeekendOrHoliday": false,
-      "holidayName": "",
-      "startTime": "13:00:00",
-      "endTime": "17:00:00",
-      "status": "available",
-      "statusText": "空き",
-      "symbol": "○",
-      "available": true
-    },
-    {
-      "groundName": "見沼臨時グラウンド",
-      "subFacilityName": "見沼臨時グラウンド 野球場Ｂ面",
-      "courtName": "野球場Ｂ面",
       "timeSlotType": "午前",
       "date": "2026-12-14",
       "dayOfWeek": "月",
@@ -12591,6 +12559,38 @@
     },
     {
       "groundName": "見沼臨時グラウンド",
+      "subFacilityName": "見沼臨時グラウンド 野球場Ａ面",
+      "courtName": "野球場Ａ面",
+      "timeSlotType": "午後",
+      "date": "2026-12-14",
+      "dayOfWeek": "月",
+      "isWeekendOrHoliday": false,
+      "holidayName": "",
+      "startTime": "13:00:00",
+      "endTime": "17:00:00",
+      "status": "available",
+      "statusText": "空き",
+      "symbol": "○",
+      "available": true
+    },
+    {
+      "groundName": "見沼臨時グラウンド",
+      "subFacilityName": "見沼臨時グラウンド 野球場Ｂ面",
+      "courtName": "野球場Ｂ面",
+      "timeSlotType": "午前",
+      "date": "2026-12-14",
+      "dayOfWeek": "月",
+      "isWeekendOrHoliday": false,
+      "holidayName": "",
+      "startTime": "09:00:00",
+      "endTime": "13:00:00",
+      "status": "available",
+      "statusText": "空き",
+      "symbol": "○",
+      "available": true
+    },
+    {
+      "groundName": "見沼臨時グラウンド",
       "subFacilityName": "見沼臨時グラウンド 野球場Ｂ面",
       "courtName": "野球場Ｂ面",
       "timeSlotType": "午後",
@@ -24568,9 +24568,9 @@
       "holidayName": "",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "full",
-      "statusText": "予約あり",
-      "symbol": "×",
+      "status": "closed",
+      "statusText": "休館/保守",
+      "symbol": "-",
       "available": false
     },
     {
