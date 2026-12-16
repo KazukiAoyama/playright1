@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16 09:12:35 JST",
+  "updatedAt": "2026-12-16 09:42:48 JST",
   "facilityCategory": "さいたま市公共施設予約システム（少年野球場・ソフトボール場）",
   "targetUrl": "https://saitama.rsv.ws-scs.jp/web/rsvWTransInstSrchBuildAction.do",
   "targetGrounds": [
@@ -57,9 +57,9 @@
     }
   ],
   "totalSlots": 3472,
-  "availableSlotsCount": 718,
+  "availableSlotsCount": 720,
   "weekendHolidaySlots": 1008,
-  "weekendHolidayAvailable": 13,
+  "weekendHolidayAvailable": 15,
   "data": [
     {
       "groundName": "さくら草公園",
@@ -17832,10 +17832,10 @@
       "holidayName": "",
       "startTime": "12:00:00",
       "endTime": "15:00:00",
-      "status": "full",
-      "statusText": "予約あり",
-      "symbol": "×",
-      "available": false
+      "status": "available",
+      "statusText": "空き",
+      "symbol": "○",
+      "available": true
     },
     {
       "groundName": "西堀高沼公園",
@@ -17848,10 +17848,10 @@
       "holidayName": "",
       "startTime": "15:00:00",
       "endTime": "18:00:00",
-      "status": "full",
-      "statusText": "予約あり",
-      "symbol": "×",
-      "available": false
+      "status": "available",
+      "statusText": "空き",
+      "symbol": "○",
+      "available": true
     },
     {
       "groundName": "西遊馬公園",
