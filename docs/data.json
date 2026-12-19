@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-19 16:12:06 JST",
+  "updatedAt": "2026-12-19 16:42:09 JST",
   "facilityName": "秋ヶ瀬公園",
   "purposes": [
     "軟式野球",
     "ソフトボール"
   ],
   "totalSlots": 1440,
-  "availableSlotsCount": 77,
+  "availableSlotsCount": 81,
   "data": [
     {
       "subFacilityId": 303,
@@ -542,10 +542,10 @@
       "date": "2026-12-20",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "8",
-      "statusText": "予約済",
-      "symbol": "×",
-      "available": false,
+      "status": "1",
+      "statusText": "空き",
+      "symbol": "○",
+      "available": true,
       "lotteryAppNum": 10
     },
     {
@@ -617,10 +617,10 @@
       "date": "2026-12-20",
       "startTime": "08:30:00",
       "endTime": "12:30:00",
-      "status": "8",
-      "statusText": "予約済",
-      "symbol": "×",
-      "available": false,
+      "status": "1",
+      "statusText": "空き",
+      "symbol": "○",
+      "available": true,
       "lotteryAppNum": 25
     },
     {
@@ -647,10 +647,10 @@
       "date": "2026-12-20",
       "startTime": "08:30:00",
       "endTime": "12:30:00",
-      "status": "8",
-      "statusText": "予約済",
-      "symbol": "×",
-      "available": false,
+      "status": "1",
+      "statusText": "空き",
+      "symbol": "○",
+      "available": true,
       "lotteryAppNum": 27
     },
     {
@@ -677,10 +677,10 @@
       "date": "2026-12-20",
       "startTime": "08:30:00",
       "endTime": "12:30:00",
-      "status": "8",
-      "statusText": "予約済",
-      "symbol": "×",
-      "available": false,
+      "status": "1",
+      "statusText": "空き",
+      "symbol": "○",
+      "available": true,
       "lotteryAppNum": 22
     },
     {
