@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 22:43:55 JST",
+  "updatedAt": "2027-01-02 06:13:45 JST",
   "facilityCategory": "さいたま市公共施設予約システム（少年野球場・ソフトボール場）",
   "targetUrl": "https://saitama.rsv.ws-scs.jp/web/rsvWTransInstSrchBuildAction.do",
   "targetGrounds": [
@@ -57,7 +57,7 @@
     }
   ],
   "totalSlots": 3304,
-  "availableSlotsCount": 662,
+  "availableSlotsCount": 658,
   "weekendHolidaySlots": 1008,
   "weekendHolidayAvailable": 8,
   "data": [
@@ -72,8 +72,8 @@
       "holidayName": "",
       "startTime": "09:00:00",
       "endTime": "13:00:00",
-      "status": "closed",
-      "statusText": "休館/保守",
+      "status": "unavailable",
+      "statusText": "期間外",
       "symbol": "-",
       "available": false
     },
@@ -88,8 +88,8 @@
       "holidayName": "",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "closed",
-      "statusText": "休館/保守",
+      "status": "unavailable",
+      "statusText": "期間外",
       "symbol": "-",
       "available": false
     },
@@ -104,8 +104,8 @@
       "holidayName": "",
       "startTime": "09:00:00",
       "endTime": "13:00:00",
-      "status": "closed",
-      "statusText": "休館/保守",
+      "status": "unavailable",
+      "statusText": "期間外",
       "symbol": "-",
       "available": false
     },
@@ -120,8 +120,8 @@
       "holidayName": "",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "closed",
-      "statusText": "休館/保守",
+      "status": "unavailable",
+      "statusText": "期間外",
       "symbol": "-",
       "available": false
     },
@@ -136,8 +136,8 @@
       "holidayName": "",
       "startTime": "09:00:00",
       "endTime": "13:00:00",
-      "status": "closed",
-      "statusText": "休館/保守",
+      "status": "unavailable",
+      "statusText": "期間外",
       "symbol": "-",
       "available": false
     },
@@ -152,8 +152,8 @@
       "holidayName": "",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "closed",
-      "statusText": "休館/保守",
+      "status": "unavailable",
+      "statusText": "期間外",
       "symbol": "-",
       "available": false
     },
@@ -168,8 +168,8 @@
       "holidayName": "",
       "startTime": "09:00:00",
       "endTime": "13:00:00",
-      "status": "closed",
-      "statusText": "休館/保守",
+      "status": "unavailable",
+      "statusText": "期間外",
       "symbol": "-",
       "available": false
     },
@@ -184,8 +184,8 @@
       "holidayName": "",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "closed",
-      "statusText": "休館/保守",
+      "status": "unavailable",
+      "statusText": "期間外",
       "symbol": "-",
       "available": false
     },
@@ -200,8 +200,8 @@
       "holidayName": "",
       "startTime": "09:00:00",
       "endTime": "13:00:00",
-      "status": "closed",
-      "statusText": "休館/保守",
+      "status": "unavailable",
+      "statusText": "期間外",
       "symbol": "-",
       "available": false
     },
@@ -216,8 +216,8 @@
       "holidayName": "",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "closed",
-      "statusText": "休館/保守",
+      "status": "unavailable",
+      "statusText": "期間外",
       "symbol": "-",
       "available": false
     },
@@ -232,8 +232,8 @@
       "holidayName": "",
       "startTime": "09:00:00",
       "endTime": "13:00:00",
-      "status": "closed",
-      "statusText": "休館/保守",
+      "status": "unavailable",
+      "statusText": "期間外",
       "symbol": "-",
       "available": false
     },
@@ -248,8 +248,8 @@
       "holidayName": "",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "closed",
-      "statusText": "休館/保守",
+      "status": "unavailable",
+      "statusText": "期間外",
       "symbol": "-",
       "available": false
     },
@@ -264,8 +264,8 @@
       "holidayName": "",
       "startTime": "09:00:00",
       "endTime": "13:00:00",
-      "status": "closed",
-      "statusText": "休館/保守",
+      "status": "unavailable",
+      "statusText": "期間外",
       "symbol": "-",
       "available": false
     },
@@ -280,8 +280,8 @@
       "holidayName": "",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "closed",
-      "statusText": "休館/保守",
+      "status": "unavailable",
+      "statusText": "期間外",
       "symbol": "-",
       "available": false
     },
@@ -296,8 +296,8 @@
       "holidayName": "",
       "startTime": "09:00:00",
       "endTime": "13:00:00",
-      "status": "closed",
-      "statusText": "休館/保守",
+      "status": "unavailable",
+      "statusText": "期間外",
       "symbol": "-",
       "available": false
     },
@@ -312,8 +312,8 @@
       "holidayName": "",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "closed",
-      "statusText": "休館/保守",
+      "status": "unavailable",
+      "statusText": "期間外",
       "symbol": "-",
       "available": false
     },
@@ -328,8 +328,8 @@
       "holidayName": "",
       "startTime": "09:00:00",
       "endTime": "13:00:00",
-      "status": "closed",
-      "statusText": "休館/保守",
+      "status": "unavailable",
+      "statusText": "期間外",
       "symbol": "-",
       "available": false
     },
@@ -344,8 +344,8 @@
       "holidayName": "",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "closed",
-      "statusText": "休館/保守",
+      "status": "unavailable",
+      "statusText": "期間外",
       "symbol": "-",
       "available": false
     },
@@ -360,8 +360,8 @@
       "holidayName": "",
       "startTime": "09:00:00",
       "endTime": "13:00:00",
-      "status": "closed",
-      "statusText": "休館/保守",
+      "status": "unavailable",
+      "statusText": "期間外",
       "symbol": "-",
       "available": false
     },
@@ -376,8 +376,8 @@
       "holidayName": "",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "closed",
-      "statusText": "休館/保守",
+      "status": "unavailable",
+      "statusText": "期間外",
       "symbol": "-",
       "available": false
     },
@@ -392,8 +392,8 @@
       "holidayName": "",
       "startTime": "09:00:00",
       "endTime": "13:00:00",
-      "status": "closed",
-      "statusText": "休館/保守",
+      "status": "unavailable",
+      "statusText": "期間外",
       "symbol": "-",
       "available": false
     },
@@ -408,8 +408,8 @@
       "holidayName": "",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "closed",
-      "statusText": "休館/保守",
+      "status": "unavailable",
+      "statusText": "期間外",
       "symbol": "-",
       "available": false
     },
@@ -776,10 +776,10 @@
       "holidayName": "",
       "startTime": "07:00:00",
       "endTime": "09:00:00",
-      "status": "partial",
-      "statusText": "一部空き",
-      "symbol": "△",
-      "available": true
+      "status": "unavailable",
+      "statusText": "期間外",
+      "symbol": "-",
+      "available": false
     },
     {
       "groundName": "西堀高沼公園",
@@ -792,10 +792,10 @@
       "holidayName": "",
       "startTime": "09:00:00",
       "endTime": "12:00:00",
-      "status": "partial",
-      "statusText": "一部空き",
-      "symbol": "△",
-      "available": true
+      "status": "unavailable",
+      "statusText": "期間外",
+      "symbol": "-",
+      "available": false
     },
     {
       "groundName": "西堀高沼公園",
@@ -808,10 +808,10 @@
       "holidayName": "",
       "startTime": "12:00:00",
       "endTime": "15:00:00",
-      "status": "partial",
-      "statusText": "一部空き",
-      "symbol": "△",
-      "available": true
+      "status": "unavailable",
+      "statusText": "期間外",
+      "symbol": "-",
+      "available": false
     },
     {
       "groundName": "西堀高沼公園",
@@ -824,10 +824,10 @@
       "holidayName": "",
       "startTime": "15:00:00",
       "endTime": "18:00:00",
-      "status": "partial",
-      "statusText": "一部空き",
-      "symbol": "△",
-      "available": true
+      "status": "unavailable",
+      "statusText": "期間外",
+      "symbol": "-",
+      "available": false
     },
     {
       "groundName": "西遊馬公園",
@@ -840,8 +840,8 @@
       "holidayName": "",
       "startTime": "09:00:00",
       "endTime": "13:00:00",
-      "status": "closed",
-      "statusText": "休館/保守",
+      "status": "unavailable",
+      "statusText": "期間外",
       "symbol": "-",
       "available": false
     },
@@ -856,8 +856,8 @@
       "holidayName": "",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "closed",
-      "statusText": "休館/保守",
+      "status": "unavailable",
+      "statusText": "期間外",
       "symbol": "-",
       "available": false
     },
@@ -872,8 +872,8 @@
       "holidayName": "",
       "startTime": "09:00:00",
       "endTime": "13:00:00",
-      "status": "closed",
-      "statusText": "休館/保守",
+      "status": "unavailable",
+      "statusText": "期間外",
       "symbol": "-",
       "available": false
     },
@@ -888,8 +888,8 @@
       "holidayName": "",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "closed",
-      "statusText": "休館/保守",
+      "status": "unavailable",
+      "statusText": "期間外",
       "symbol": "-",
       "available": false
     },
@@ -904,8 +904,8 @@
       "holidayName": "",
       "startTime": "09:00:00",
       "endTime": "13:00:00",
-      "status": "closed",
-      "statusText": "休館/保守",
+      "status": "unavailable",
+      "statusText": "期間外",
       "symbol": "-",
       "available": false
     },
@@ -920,8 +920,8 @@
       "holidayName": "",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "closed",
-      "statusText": "休館/保守",
+      "status": "unavailable",
+      "statusText": "期間外",
       "symbol": "-",
       "available": false
     },
@@ -936,8 +936,8 @@
       "holidayName": "",
       "startTime": "09:00:00",
       "endTime": "13:00:00",
-      "status": "closed",
-      "statusText": "休館/保守",
+      "status": "unavailable",
+      "statusText": "期間外",
       "symbol": "-",
       "available": false
     },
@@ -952,8 +952,8 @@
       "holidayName": "",
       "startTime": "13:00:00",
       "endTime": "17:00:00",
-      "status": "closed",
-      "statusText": "休館/保守",
+      "status": "unavailable",
+      "statusText": "期間外",
       "symbol": "-",
       "available": false
     },
