@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 09:43:56 JST",
+  "updatedAt": "2027-01-02 10:14:20 JST",
   "facilityName": "秋ヶ瀬公園",
   "purposes": [
     "軟式野球",
@@ -14496,7 +14496,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 4
+      "lotteryAppNum": 7
     },
     {
       "subFacilityId": 630,
@@ -14526,7 +14526,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 4
+      "lotteryAppNum": 7
     },
     {
       "subFacilityId": 631,
@@ -14586,7 +14586,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 0
+      "lotteryAppNum": 3
     },
     {
       "subFacilityId": 633,
@@ -14676,7 +14676,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 4
+      "lotteryAppNum": 7
     },
     {
       "subFacilityId": 270,
@@ -15576,7 +15576,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 4
+      "lotteryAppNum": 7
     },
     {
       "subFacilityId": 630,
@@ -15606,7 +15606,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 4
+      "lotteryAppNum": 7
     },
     {
       "subFacilityId": 631,
@@ -15666,7 +15666,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 0
+      "lotteryAppNum": 3
     },
     {
       "subFacilityId": 633,
@@ -15756,7 +15756,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 4
+      "lotteryAppNum": 7
     },
     {
       "subFacilityId": 270,
@@ -17901,7 +17901,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 1
+      "lotteryAppNum": 2
     },
     {
       "subFacilityId": 269,
@@ -17991,7 +17991,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 0
+      "lotteryAppNum": 2
     },
     {
       "subFacilityId": 274,
@@ -20421,7 +20421,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 0
+      "lotteryAppNum": 2
     },
     {
       "subFacilityId": 269,
@@ -20451,7 +20451,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 1
+      "lotteryAppNum": 2
     },
     {
       "subFacilityId": 270,
