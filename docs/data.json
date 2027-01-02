@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 13:13:26 JST",
+  "updatedAt": "2027-01-02 13:43:47 JST",
   "facilityName": "秋ヶ瀬公園",
   "purposes": [
     "軟式野球",
@@ -20451,7 +20451,7 @@
       "statusText": "抽選受付",
       "symbol": "△",
       "available": true,
-      "lotteryAppNum": 5
+      "lotteryAppNum": 6
     },
     {
       "subFacilityId": 270,
